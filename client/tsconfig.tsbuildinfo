@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/aiassistant.tsx","./src/components/busmap.tsx","./src/components/layout.tsx","./src/context/authcontext.tsx","./src/lib/api.ts","./src/pages/admindashboard.tsx","./src/pages/driverdashboard.tsx","./src/pages/landingpage.tsx","./src/pages/loginpage.tsx","./src/pages/studentdashboard.tsx"],"version":"5.9.3"}
